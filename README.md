@@ -33,5 +33,4 @@ This project is a simple FastAPI backend that demonstrates integrating an LLM (O
 - `openai_client.py` encapsulates OpenAI calls. If `OPENAI_API_KEY` is not set, friendly placeholder text is returned instead of failing silently.
 - The project is intentionally small and straightforward so you can extend it (add LangChain, more tools, speech, caching, etc.).
 
-## Important
-- This is a sample project for local testing. Do not commit your real API keys to a public repo.
+ 
